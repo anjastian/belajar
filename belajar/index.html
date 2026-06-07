@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Website Anjastian</title>
+
+    <style>
+       body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 100vh;
+    margin: 0;
+}
+
+        h1 {
+            color: #0066cc;
+                text-align: center;
+        }
+
+        .card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+        button {
+            background-color: #0066cc;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #004c99;
+        }
+        input {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+}
+    </style>
+</head>
+<body>
+
+<script>
+function login() {
+
+    let username = document.getElementById("username").value;
+    let password = document.getElementById("password").value;
+
+    if(username == "admin" && password == "admin") {
+
+        localStorage.setItem("username", username);
+
+        window.location.href = "dashboard.html";
+    }
+    else {
+        alert("Username atau Password Salah!");
+    }
+}
+
+
+
+</script>
+    <div class="card">
+       
+    <h1>Login</h1>
+    
+
+    <label>Username</label>
+    <br>
+    <input type="text" id="username">
+    <br><br>
+
+    <label>Password</label>
+    <br>
+    <input type="password" id="password">
+    <br><br>
+
+    <button onclick="login()">Masuk</button>
+    
+
+</div>
+
+     
+</body>
+</html>

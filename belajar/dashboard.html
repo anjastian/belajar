@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+</head>
+<body>
+
+<h1 id="welcome"></h1>
+<button onclick="logout()">Logout</button>
+
+<script>
+
+    function logout() {
+    localStorage.clear();
+    window.location.href = "index.html";
+}
+</script>
+
+<script>
+
+let nama = localStorage.getItem("username");
+
+document.getElementById("welcome").innerHTML =
+    "Selamat Datang, " + nama;
+
+</script>
+
+
+</body>
+</html>
